@@ -1,6 +1,6 @@
-**Senior Backend Engineer | Go · Distributed Systems · EVM/RPC Infrastructure**
+**Senior Software Engineer | Go · Distributed Systems · AI Compute Infrastructure · Web3**
 
-I've spent 6+ years building distributed systems across fintech, telecom, and Web3, including Kafka-backed services processing **20M+ events/day**. I also independently built and operated a low-latency Go trading system on Base (an Ethereum Layer 2) that identified price differences between decentralized exchanges and executed trades.
+I've spent 6+ years building distributed systems across fintech, Web3, and AI compute infrastructure, including Kafka-backed services processing **20M+ events/day**. I also independently built and operated a low-latency Go trading system on Base (an Ethereum Layer 2) that identified price differences between decentralized exchanges and executed trades.
 
 ## Low-Latency Trading Infrastructure on Base
 
@@ -22,4 +22,4 @@ The Go backend monitored Base Flashblocks, fetched pool state in batches, and ev
 - Built long-running financial workflows with Temporal, using idempotent payouts and compensating actions to handle failures.
 - Created a shared distributed tracing library adopted across **10+ services**.
 
-**Tech stack:** Go · Java · REST/gRPC · Kafka · Temporal · PostgreSQL · Redis · AWS/GCP · Kubernetes · Terraform · go-ethereum · Solidity
+**Tech stack:** Go · Java · Kubernetes · Temporal · Kafka · PostgreSQL · Redis · REST/gRPC · AWS/GCP · Docker · Terraform · OpenTelemetry · go-ethereum · Solidity
